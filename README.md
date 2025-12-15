@@ -1,12 +1,44 @@
-# React + Vite
+# Track Your Expense
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **personal expense tracker** built using **React and Vite** that helps you manage your daily expenses, categorize spending, and visualize your finances in a simple and intuitive way.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔗 *(Add your deployed app link here, e.g., Netlify, Vercel, or GitHub Pages)*
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 💸 **Add & Remove Expenses** – Track how much you spend easily.  
+- 💸 **Filter & edit Expenses** – filter & edit expenses wright click functionality . 
+- 🗂️ **Categorize Transactions** – Organize expenses by category (e.g., Food, Bills, Shopping).  
+- 📊 **Expense Summary** – View your total expenses at a glance.  
+- 🧠 **React + Vite Setup** – Modern front-end stack for fast development and build performance.  
+- 📱 **Responsive UI** – Works well on both desktop and mobile screens.
+
+
+
+## 🛠️ Technologies Used
+
+| Tool / Library | Version / Purpose |
+|----------------|------------------|
+| React          | UI Library       |
+| Vite           | Build Tool       |
+| HTML & CSS     | Structure & Style|
+| JavaScript     | App Logic        |
+
+## 🧭 Getting Started
+
+### 📋 Prerequisites
+
+Make sure you have **Node.js** and **npm** installed:
+
+```bash
+node -v
+npm -v
+
+## clone
+git clone https://github.com/arakhitasabata635/Track-Your-Expense.git
+
+
+
+
